@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Mon Nov 23 11:18:52 UTC 2026
+description=Consume employee messages from Solace and store in CPI Data Store
